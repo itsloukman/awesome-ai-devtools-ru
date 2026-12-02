@@ -306,6 +306,7 @@ flowchart LR
 |---|---|---|
 | [Figma Make](https://www.figma.com/make/) | Прототипы и приложения из промпта прямо в Figma | 🆓 |
 | [Figma Dev Mode MCP](https://help.figma.com/hc/en-us/articles/32132100833559) | Передаёт дизайн из Figma агентам (Cursor, Claude Code, Copilot) | 🔌 |
+| [Kite](https://kite.new) | Дизайн-холст, на котором ИИ-агенты (Claude Code, Cursor, Codex) через MCP рисуют редактируемые слои в одном файле с командой; экспорт фреймов в HTML, React и Tailwind | 🆓 🔌 |
 | [Google Stitch](https://stitch.withgoogle.com) | UI-дизайн и фронтенд-код из текста или эскиза | 🆓 |
 | [Magic Patterns](https://www.magicpatterns.com) | Прототипирование UI для продуктовых команд | 🆓 |
 | [Builder.io Fusion](https://www.builder.io) | Визуальная разработка поверх существующего кода | 🆓 |
